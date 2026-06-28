@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
     <string name="app_name">StickyLink</string>
     <string name="opacity_format">背景の透明度: %1$d%%</string>

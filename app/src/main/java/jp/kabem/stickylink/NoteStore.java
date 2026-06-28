@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package jp.kabem.stickylink;
 
 import android.content.Context;

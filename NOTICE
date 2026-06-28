@@ -1,0 +1,26 @@
+StickyLink
+Copyright (c) 2026 medynto
+
+StickyLink is released under the GNU General Public License v3.0 or later
+(GPL-3.0-or-later).
+See the LICENSE file for the full license text.
+
+This project is an Android sticky note widget app with optional integration
+features for Obsidian-compatible Markdown folders and the Notion API.
+
+StickyLink is not affiliated with, endorsed by, or sponsored by Obsidian,
+Notion, Google, Android, or Gradle.
+
+Obsidian is a trademark or registered trademark of its respective owner.
+Notion is a trademark or registered trademark of Notion Labs, Inc.
+Android is a trademark of Google LLC.
+Gradle is a trademark or registered trademark of Gradle, Inc.
+
+Source files in this repository include SPDX license identifiers where
+practical:
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+Third-party tools and platform components used to build or run this project are
+governed by their own license terms. See THIRD_PARTY_NOTICES.md for additional
+notes.

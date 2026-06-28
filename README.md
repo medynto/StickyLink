@@ -87,8 +87,25 @@ Notionで付箋ページを編集した後、一覧画面の `Obsidian / Notion�
 
 ## ライセンス
 
-MIT License
+このリポジトリ内のアプリ本体のソースコードは GNU General Public License v3.0 or later で公開しています。
 
 Copyright (c) 2026 medynto
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 or later. See the [LICENSE](LICENSE) file for details.
+
+追加の権利表示と第三者コンポーネントについては [NOTICE](NOTICE) と [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) も参照してください。
+
+### ライセンス範囲
+
+- アプリ本体のソースコード: GNU General Public License v3.0 or later
+- Gradle Wrapper: Gradleプロジェクトの配布条件に従います
+- Android SDK / Android Gradle Plugin: GoogleおよびAndroid Open Source Projectの各ライセンスに従います
+- Notion API、Obsidian、Android、Gradleなどの名称・商標は各権利者に帰属します
+
+### 再配布時の注意
+
+GPL-3.0-or-laterの条件により、このアプリまたは改変版を配布する場合は、対応するソースコードも同じライセンス条件で利用できるようにしてください。詳しい条件は [LICENSE](LICENSE) の本文を確認してください。
+
+### 連携サービスについて
+
+StickyLinkはObsidianおよびNotionと連携できますが、ObsidianまたはNotionの公式アプリではありません。各サービスのAPI、利用規約、商標、ブランドガイドラインに従って利用してください。
