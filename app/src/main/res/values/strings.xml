@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">StickyLink</string>
+    <string name="opacity_format">背景の透明度: %1$d%%</string>
+    <string name="font_size_format">フォントサイズ: %1$dsp</string>
+</resources>
