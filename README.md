@@ -32,6 +32,15 @@ Androidのホーム画面に置ける付箋ウィジェットアプリです。�
 - Build Tools: 35.0.0
 - Gradle Wrapper: 8.9
 
+## 依存ライブラリ
+
+外部ライブラリは追加していません。Android標準APIとJava標準ライブラリのみを使用しています。
+
+- Android Gradle Plugin: 8.7.3
+- Gradle Wrapper: 8.9
+- Android SDK: 35
+- Java: 17
+
 PowerShellで再ビルドする場合:
 
 ```powershell
@@ -67,3 +76,19 @@ ObsidianでMarkdownを編集した後、一覧画面の `Obsidian / Notionの変
 REST APIリクエストには `Notion-Version: 2026-03-11` を指定しています。
 
 Notionで付箋ページを編集した後、一覧画面の `Obsidian / Notionの変更を取り込む` を押すと、タイトルと段落本文を付箋へ反映します。Notion Integrationには読み取り権限も必要です。
+
+## セキュリティと注意事項
+
+- Notion Integration tokenや親ページIDはソースコードに含めません。
+- 端末内のSharedPreferencesに設定値を保存します。
+- `.env`、秘密鍵、署名用keystore、`local.properties`、ビルド成果物はGit管理対象外です。
+- 公開リポジトリへAPIキーや署名鍵をpushしないでください。
+- Obsidian / Notionからの取り込みは手動同期です。同時編集時は、取り込みボタンを押した時点の外部側の内容で付箋が上書きされます。
+
+## ライセンス
+
+MIT License
+
+Copyright (c) 2026 medynto
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.

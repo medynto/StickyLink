@@ -2,6 +2,15 @@
 .tools/
 .codex-remote-attachments/
 .idea/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+secrets.properties
+google-services.json
 local.properties
 build/
 app/build/
